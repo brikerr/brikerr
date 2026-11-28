@@ -27,11 +27,11 @@ Site: [briankerr.design](https://www.briankerr.design)
 ### Latest from The Context Window
 
 <!-- BLOG-POST-LIST:START -->
-- [Google Docs can now do more with Microsoft Word documents without converting the file](https://contextwindow.news/article/google-docs-can-now-do-more-with-microsoft-word-documents-without-converting-the-file)
-- [Android app developers will have to publicly post address, phone number in 2027](https://contextwindow.news/article/android-app-developers-will-have-to-publicly-post-address-phone-number-in-2027)
-- [When Google Store Black Friday 2026 deals end: Schedule](https://contextwindow.news/article/when-google-store-black-friday-2026-deals-end-schedule)
-- [Overtime Episode 092: The obvious answer is AirPods Pro 3](https://contextwindow.news/article/overtime-episode-092-the-obvious-answer-is-airpods-pro-3)
-- [Tech We're Thankful For](https://contextwindow.news/article/tech-were-thankful-for)
+- [Happy Hacksgiving!*](https://contextwindow.news/article/happy-hacksgiving)
+- [With the way things are going, you’ll probably never get this $699 Samsung Tab S11 deal again](https://contextwindow.news/article/with-the-way-things-are-going-youll-probably-never-get-this-dollar699-samsung-tab-s11-deal-again)
+- [Narwal Freo 20 is my favorite robot vacuum + mop, and its sale price makes it even better](https://contextwindow.news/article/narwal-freo-20-is-my-favorite-robot-vacuum-mop-and-its-sale-price-makes-it-even-better)
+- [Robot Jellyfish Swims On Solar Power](https://contextwindow.news/article/robot-jellyfish-swims-on-solar-power)
+- [The end of the interface is the beginning of design](https://contextwindow.news/article/the-end-of-the-interface-is-the-beginning-of-design)
 <!-- BLOG-POST-LIST:END -->
 
 ### Elsewhere
