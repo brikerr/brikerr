@@ -27,11 +27,11 @@ Site: [briankerr.design](https://www.briankerr.design)
 ### Latest from The Context Window
 
 <!-- BLOG-POST-LIST:START -->
-- [Happy Hacksgiving!*](https://contextwindow.news/article/happy-hacksgiving)
-- [With the way things are going, you’ll probably never get this $699 Samsung Tab S11 deal again](https://contextwindow.news/article/with-the-way-things-are-going-youll-probably-never-get-this-dollar699-samsung-tab-s11-deal-again)
-- [Narwal Freo 20 is my favorite robot vacuum + mop, and its sale price makes it even better](https://contextwindow.news/article/narwal-freo-20-is-my-favorite-robot-vacuum-mop-and-its-sale-price-makes-it-even-better)
-- [Robot Jellyfish Swims On Solar Power](https://contextwindow.news/article/robot-jellyfish-swims-on-solar-power)
-- [The end of the interface is the beginning of design](https://contextwindow.news/article/the-end-of-the-interface-is-the-beginning-of-design)
+- [The best Cyber Monday deals you can already shop](https://contextwindow.news/article/the-best-cyber-monday-deals-you-can-already-shop)
+- [3DCarParts.org May Have STLs For Your Next Auto Repair](https://contextwindow.news/article/3dcarpartsorg-may-have-stls-for-your-next-auto-repair)
+- [The best Cyber Monday deals on our favorite smart home gear](https://contextwindow.news/article/the-best-cyber-monday-deals-on-our-favorite-smart-home-gear)
+- [The tech blogger’s portable espresso grinder of choice is on sale](https://contextwindow.news/article/the-tech-bloggers-portable-espresso-grinder-of-choice-is-on-sale)
+- [Inside Snowflake's 2,500-Engineer AI Software Factory | Vivek Raghunathan](https://contextwindow.news/article/inside-snowflakes-2500-engineer-ai-software-factory-or-vivek-raghunathan)
 <!-- BLOG-POST-LIST:END -->
 
 ### Elsewhere
