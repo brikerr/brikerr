@@ -27,11 +27,11 @@ Site: [briankerr.design](https://www.briankerr.design)
 ### Latest from The Context Window
 
 <!-- BLOG-POST-LIST:START -->
+- [YouTube on mobile adds glassy pill navigation buttons](https://contextwindow.news/article/youtube-on-mobile-adds-glassy-pill-navigation-buttons)
+- [Fairphone starts rolling out Android 17 today, its ‘fastest’ rollout to date](https://contextwindow.news/article/fairphone-starts-rolling-out-android-17-today-its-fastest-rollout-to-date)
+- [Rotating String Instrument](https://contextwindow.news/article/rotating-string-instrument)
+- [Improving Non-Invasive EEGs by Turning Hair into Electrodes](https://contextwindow.news/article/improving-non-invasive-eegs-by-turning-hair-into-electrodes)
 - [The best Cyber Monday deals you can already shop](https://contextwindow.news/article/the-best-cyber-monday-deals-you-can-already-shop)
-- [3DCarParts.org May Have STLs For Your Next Auto Repair](https://contextwindow.news/article/3dcarpartsorg-may-have-stls-for-your-next-auto-repair)
-- [The best Cyber Monday deals on our favorite smart home gear](https://contextwindow.news/article/the-best-cyber-monday-deals-on-our-favorite-smart-home-gear)
-- [The tech blogger’s portable espresso grinder of choice is on sale](https://contextwindow.news/article/the-tech-bloggers-portable-espresso-grinder-of-choice-is-on-sale)
-- [Inside Snowflake's 2,500-Engineer AI Software Factory | Vivek Raghunathan](https://contextwindow.news/article/inside-snowflakes-2500-engineer-ai-software-factory-or-vivek-raghunathan)
 <!-- BLOG-POST-LIST:END -->
 
 ### Elsewhere
