@@ -27,11 +27,11 @@ Site: [briankerr.design](https://www.briankerr.design)
 ### Latest from The Context Window
 
 <!-- BLOG-POST-LIST:START -->
-- [YouTube on mobile adds glassy pill navigation buttons](https://contextwindow.news/article/youtube-on-mobile-adds-glassy-pill-navigation-buttons)
-- [Fairphone starts rolling out Android 17 today, its ‘fastest’ rollout to date](https://contextwindow.news/article/fairphone-starts-rolling-out-android-17-today-its-fastest-rollout-to-date)
-- [Rotating String Instrument](https://contextwindow.news/article/rotating-string-instrument)
-- [Improving Non-Invasive EEGs by Turning Hair into Electrodes](https://contextwindow.news/article/improving-non-invasive-eegs-by-turning-hair-into-electrodes)
-- [The best Cyber Monday deals you can already shop](https://contextwindow.news/article/the-best-cyber-monday-deals-you-can-already-shop)
+- [Google Messages settings getting complete redesign](https://contextwindow.news/article/google-messages-settings-getting-complete-redesign)
+- [Retrotechtacular: The Dawn Of The Jet Age](https://contextwindow.news/article/retrotechtacular-the-dawn-of-the-jet-age)
+- [Pixel 11 Pro HiLight getting ‘Priority notifications’ with Android 17 QPR3](https://contextwindow.news/article/pixel-11-pro-hilight-getting-priority-notifications-with-android-17-qpr3)
+- [Here’s everything new in Android 17 QPR3 Beta 5 [Gallery]](https://contextwindow.news/article/heres-everything-new-in-android-17-qpr3-beta-5-gallery)
+- [Android 17 QPR3 Beta 5 rolling out for Pixel](https://contextwindow.news/article/android-17-qpr3-beta-5-rolling-out-for-pixel)
 <!-- BLOG-POST-LIST:END -->
 
 ### Elsewhere
