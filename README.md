@@ -27,11 +27,11 @@ Site: [briankerr.design](https://www.briankerr.design)
 ### Latest from The Context Window
 
 <!-- BLOG-POST-LIST:START -->
-- [Google Messages settings getting complete redesign](https://contextwindow.news/article/google-messages-settings-getting-complete-redesign)
-- [Retrotechtacular: The Dawn Of The Jet Age](https://contextwindow.news/article/retrotechtacular-the-dawn-of-the-jet-age)
-- [Pixel 11 Pro HiLight getting ‘Priority notifications’ with Android 17 QPR3](https://contextwindow.news/article/pixel-11-pro-hilight-getting-priority-notifications-with-android-17-qpr3)
-- [Here’s everything new in Android 17 QPR3 Beta 5 [Gallery]](https://contextwindow.news/article/heres-everything-new-in-android-17-qpr3-beta-5-gallery)
-- [Android 17 QPR3 Beta 5 rolling out for Pixel](https://contextwindow.news/article/android-17-qpr3-beta-5-rolling-out-for-pixel)
+- [Broadening The Spectrum For The Love Of The Game](https://contextwindow.news/article/broadening-the-spectrum-for-the-love-of-the-game)
+- [MIDI Glove Makes Gestures Into Music](https://contextwindow.news/article/midi-glove-makes-gestures-into-music)
+- [Dead VFD replaced by LEDs in Vintage Tuner](https://contextwindow.news/article/dead-vfd-replaced-by-leds-in-vintage-tuner)
+- [Google explains how its gradient redesign is focused on ‘energy’](https://contextwindow.news/article/google-explains-how-its-gradient-redesign-is-focused-on-energy)
+- [Budget Synth Build Simplifies Sound Theory](https://contextwindow.news/article/budget-synth-build-simplifies-sound-theory)
 <!-- BLOG-POST-LIST:END -->
 
 ### Elsewhere
