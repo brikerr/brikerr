@@ -27,11 +27,11 @@ Site: [briankerr.design](https://www.briankerr.design)
 ### Latest from The Context Window
 
 <!-- BLOG-POST-LIST:START -->
-- [Broadening The Spectrum For The Love Of The Game](https://contextwindow.news/article/broadening-the-spectrum-for-the-love-of-the-game)
-- [MIDI Glove Makes Gestures Into Music](https://contextwindow.news/article/midi-glove-makes-gestures-into-music)
-- [Dead VFD replaced by LEDs in Vintage Tuner](https://contextwindow.news/article/dead-vfd-replaced-by-leds-in-vintage-tuner)
-- [Google explains how its gradient redesign is focused on ‘energy’](https://contextwindow.news/article/google-explains-how-its-gradient-redesign-is-focused-on-energy)
-- [Budget Synth Build Simplifies Sound Theory](https://contextwindow.news/article/budget-synth-build-simplifies-sound-theory)
+- [Examining Counterfeit Micro SD Cards in Linux](https://contextwindow.news/article/examining-counterfeit-micro-sd-cards-in-linux)
+- [Gemini 4 Neon now available for AI Mode in Google Search](https://contextwindow.news/article/gemini-4-neon-now-available-for-ai-mode-in-google-search)
+- [Magic Cards Head to the Bottom of the Ocean](https://contextwindow.news/article/magic-cards-head-to-the-bottom-of-the-ocean)
+- [A Rocket Boiler With An Extra Heat Exchanger](https://contextwindow.news/article/a-rocket-boiler-with-an-extra-heat-exchanger)
+- [2026 App Store Awards](https://contextwindow.news/article/2026-app-store-awards)
 <!-- BLOG-POST-LIST:END -->
 
 ### Elsewhere
