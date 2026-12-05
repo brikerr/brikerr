@@ -27,11 +27,11 @@ Site: [briankerr.design](https://www.briankerr.design)
 ### Latest from The Context Window
 
 <!-- BLOG-POST-LIST:START -->
-- [Examining Counterfeit Micro SD Cards in Linux](https://contextwindow.news/article/examining-counterfeit-micro-sd-cards-in-linux)
-- [Gemini 4 Neon now available for AI Mode in Google Search](https://contextwindow.news/article/gemini-4-neon-now-available-for-ai-mode-in-google-search)
-- [Magic Cards Head to the Bottom of the Ocean](https://contextwindow.news/article/magic-cards-head-to-the-bottom-of-the-ocean)
-- [A Rocket Boiler With An Extra Heat Exchanger](https://contextwindow.news/article/a-rocket-boiler-with-an-extra-heat-exchanger)
-- [2026 App Store Awards](https://contextwindow.news/article/2026-app-store-awards)
+- [I Finally Built My PERFECT Travel Tech Bag! I DO NOT Travel Without These! (2027)](https://contextwindow.news/article/i-finally-built-my-perfect-travel-tech-bag-i-do-not-travel-without-these-2027)
+- [Don’t Forget the Test Points](https://contextwindow.news/article/dont-forget-the-test-points)
+- [FreeBSD Removes i386. Will Anyone Notice?](https://contextwindow.news/article/freebsd-removes-i386-will-anyone-notice)
+- [It’s a Loom! It’s a Knitting Machine! It’s a Braider! No, it’s Kneadix!](https://contextwindow.news/article/its-a-loom-its-a-knitting-machine-its-a-braider-no-its-kneadix)
+- [Magnetic Core Memory as a USB Drive](https://contextwindow.news/article/magnetic-core-memory-as-a-usb-drive)
 <!-- BLOG-POST-LIST:END -->
 
 ### Elsewhere
