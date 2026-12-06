@@ -27,11 +27,11 @@ Site: [briankerr.design](https://www.briankerr.design)
 ### Latest from The Context Window
 
 <!-- BLOG-POST-LIST:START -->
-- [I Finally Built My PERFECT Travel Tech Bag! I DO NOT Travel Without These! (2027)](https://contextwindow.news/article/i-finally-built-my-perfect-travel-tech-bag-i-do-not-travel-without-these-2027)
-- [Don’t Forget the Test Points](https://contextwindow.news/article/dont-forget-the-test-points)
-- [FreeBSD Removes i386. Will Anyone Notice?](https://contextwindow.news/article/freebsd-removes-i386-will-anyone-notice)
-- [It’s a Loom! It’s a Knitting Machine! It’s a Braider! No, it’s Kneadix!](https://contextwindow.news/article/its-a-loom-its-a-knitting-machine-its-a-braider-no-its-kneadix)
-- [Magnetic Core Memory as a USB Drive](https://contextwindow.news/article/magnetic-core-memory-as-a-usb-drive)
+- [3D Puzzle Game for C64 Uses Every Optimization There Is](https://contextwindow.news/article/3d-puzzle-game-for-c64-uses-every-optimization-there-is)
+- [How I Built the Most AI-Pilled Company in the World | Jacob Sansbury](https://contextwindow.news/article/how-i-built-the-most-ai-pilled-company-in-the-world-or-jacob-sansbury)
+- [Gemini 4 Neon is a hit as the AI era spawns harrowing potential security threats](https://contextwindow.news/article/gemini-4-neon-is-a-hit-as-the-ai-era-spawns-harrowing-potential-security-threats)
+- [Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)](https://contextwindow.news/article/inside-techs-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engineers-or-jack-gaul-founding-deployed-swe-serval)
+- [Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers](https://contextwindow.news/article/inside-techs-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engineers)
 <!-- BLOG-POST-LIST:END -->
 
 ### Elsewhere
