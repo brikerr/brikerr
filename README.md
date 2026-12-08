@@ -27,11 +27,11 @@ Site: [briankerr.design](https://www.briankerr.design)
 ### Latest from The Context Window
 
 <!-- BLOG-POST-LIST:START -->
-- [‘Old’ Galaxy phones are a better deal; here’s what you should buy](https://contextwindow.news/article/old-galaxy-phones-are-a-better-deal-heres-what-you-should-buy)
-- [Galaxy S27 leak suggests a softer price bump for Ultra, leaving base models untouched](https://contextwindow.news/article/galaxy-s27-leak-suggests-a-softer-price-bump-for-ultra-leaving-base-models-untouched)
-- [Google’s official Pixelsnap Qi2 magnetic charger drops by over 50% in wild sale](https://contextwindow.news/article/googles-official-pixelsnap-qi2-magnetic-charger-drops-by-over-50percent-in-wild-sale)
-- [LinuxRunner Brings Linux to Modern iPhones](https://contextwindow.news/article/linuxrunner-brings-linux-to-modern-iphones)
-- [Pixel Tag review: Better than you thought, quite good in fact [Video]](https://contextwindow.news/article/pixel-tag-review-better-than-you-thought-quite-good-in-fact-video)
+- [The Great SiliConspiracy](https://contextwindow.news/article/the-great-siliconspiracy)
+- [Google expands AirDrop support on Android, now available on these 70+ devices](https://contextwindow.news/article/google-expands-airdrop-support-on-android-now-available-on-these-70-devices)
+- [Google rolling out Nano Banana 3 with precise control, new Gemini app image editor](https://contextwindow.news/article/google-rolling-out-nano-banana-3-with-precise-control-new-gemini-app-image-editor)
+- [Deals: Galaxy Z Fold 8 up to $612 off, Amazon Android Alexa Tablet back at $130 all-time low, Pixel, Anker, more](https://contextwindow.news/article/deals-galaxy-z-fold-8-up-to-dollar612-off-amazon-android-alexa-tablet-back-at-dollar130-all-time-low-pixel-anker-more)
+- [Samsung’s Dynamic Island clone gets a hands-on leak [Video]](https://contextwindow.news/article/samsungs-dynamic-island-clone-gets-a-hands-on-leak-video)
 <!-- BLOG-POST-LIST:END -->
 
 ### Elsewhere
