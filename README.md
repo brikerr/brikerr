@@ -27,11 +27,11 @@ Site: [briankerr.design](https://www.briankerr.design)
 ### Latest from The Context Window
 
 <!-- BLOG-POST-LIST:START -->
-- [3D Puzzle Game for C64 Uses Every Optimization There Is](https://contextwindow.news/article/3d-puzzle-game-for-c64-uses-every-optimization-there-is)
-- [How I Built the Most AI-Pilled Company in the World | Jacob Sansbury](https://contextwindow.news/article/how-i-built-the-most-ai-pilled-company-in-the-world-or-jacob-sansbury)
-- [Gemini 4 Neon is a hit as the AI era spawns harrowing potential security threats](https://contextwindow.news/article/gemini-4-neon-is-a-hit-as-the-ai-era-spawns-harrowing-potential-security-threats)
-- [Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)](https://contextwindow.news/article/inside-techs-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engineers-or-jack-gaul-founding-deployed-swe-serval)
-- [Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers](https://contextwindow.news/article/inside-techs-fastest-growing-role-why-everyone-is-hiring-forward-deployed-engineers)
+- [‘Old’ Galaxy phones are a better deal; here’s what you should buy](https://contextwindow.news/article/old-galaxy-phones-are-a-better-deal-heres-what-you-should-buy)
+- [Galaxy S27 leak suggests a softer price bump for Ultra, leaving base models untouched](https://contextwindow.news/article/galaxy-s27-leak-suggests-a-softer-price-bump-for-ultra-leaving-base-models-untouched)
+- [Google’s official Pixelsnap Qi2 magnetic charger drops by over 50% in wild sale](https://contextwindow.news/article/googles-official-pixelsnap-qi2-magnetic-charger-drops-by-over-50percent-in-wild-sale)
+- [LinuxRunner Brings Linux to Modern iPhones](https://contextwindow.news/article/linuxrunner-brings-linux-to-modern-iphones)
+- [Pixel Tag review: Better than you thought, quite good in fact [Video]](https://contextwindow.news/article/pixel-tag-review-better-than-you-thought-quite-good-in-fact-video)
 <!-- BLOG-POST-LIST:END -->
 
 ### Elsewhere
