@@ -27,11 +27,11 @@ Site: [briankerr.design](https://www.briankerr.design)
 ### Latest from The Context Window
 
 <!-- BLOG-POST-LIST:START -->
-- [The Great SiliConspiracy](https://contextwindow.news/article/the-great-siliconspiracy)
-- [Google expands AirDrop support on Android, now available on these 70+ devices](https://contextwindow.news/article/google-expands-airdrop-support-on-android-now-available-on-these-70-devices)
-- [Google rolling out Nano Banana 3 with precise control, new Gemini app image editor](https://contextwindow.news/article/google-rolling-out-nano-banana-3-with-precise-control-new-gemini-app-image-editor)
-- [Deals: Galaxy Z Fold 8 up to $612 off, Amazon Android Alexa Tablet back at $130 all-time low, Pixel, Anker, more](https://contextwindow.news/article/deals-galaxy-z-fold-8-up-to-dollar612-off-amazon-android-alexa-tablet-back-at-dollar130-all-time-low-pixel-anker-more)
-- [Samsung’s Dynamic Island clone gets a hands-on leak [Video]](https://contextwindow.news/article/samsungs-dynamic-island-clone-gets-a-hands-on-leak-video)
+- [Mid-week Android app deals and freebies: Ticket to Ride, Earthlings Beware, Lanternfall, more](https://contextwindow.news/article/mid-week-android-app-deals-and-freebies-ticket-to-ride-earthlings-beware-lanternfall-more)
+- [Nothing Phone (3) is the latest Android phone to get AirDrop support](https://contextwindow.news/article/nothing-phone-3-is-the-latest-android-phone-to-get-airdrop-support)
+- [FLOSS Weekly Episode 884: On the Shoulders of Giants](https://contextwindow.news/article/floss-weekly-episode-884-on-the-shoulders-of-giants)
+- [New Google Home Speaker and Nest Wifi Pro firmware updates rolling out](https://contextwindow.news/article/new-google-home-speaker-and-nest-wifi-pro-firmware-updates-rolling-out)
+- [What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)](https://contextwindow.news/article/what-you-can-build-in-24-hours-with-small-language-models-on-a-lenovo-thinkstation-pgx-nvidia-gb10)
 <!-- BLOG-POST-LIST:END -->
 
 ### Elsewhere
