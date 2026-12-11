@@ -27,11 +27,11 @@ Site: [briankerr.design](https://www.briankerr.design)
 ### Latest from The Context Window
 
 <!-- BLOG-POST-LIST:START -->
-- [Mid-week Android app deals and freebies: Ticket to Ride, Earthlings Beware, Lanternfall, more](https://contextwindow.news/article/mid-week-android-app-deals-and-freebies-ticket-to-ride-earthlings-beware-lanternfall-more)
-- [Nothing Phone (3) is the latest Android phone to get AirDrop support](https://contextwindow.news/article/nothing-phone-3-is-the-latest-android-phone-to-get-airdrop-support)
-- [FLOSS Weekly Episode 884: On the Shoulders of Giants](https://contextwindow.news/article/floss-weekly-episode-884-on-the-shoulders-of-giants)
-- [New Google Home Speaker and Nest Wifi Pro firmware updates rolling out](https://contextwindow.news/article/new-google-home-speaker-and-nest-wifi-pro-firmware-updates-rolling-out)
-- [What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)](https://contextwindow.news/article/what-you-can-build-in-24-hours-with-small-language-models-on-a-lenovo-thinkstation-pgx-nvidia-gb10)
+- [Today’s Android app deals and freebies: STAR WARS KOTOR 1 and 2, MEGA MAN X, Ace Attorney, more](https://contextwindow.news/article/todays-android-app-deals-and-freebies-star-wars-kotor-1-and-2-mega-man-x-ace-attorney-more)
+- [A Kids’ Console With a Friendly Interface](https://contextwindow.news/article/a-kids-console-with-a-friendly-interface)
+- [Motorola Signature 27 review: The OnePlus 16 we’ll never get](https://contextwindow.news/article/motorola-signature-27-review-the-oneplus-16-well-never-get)
+- [Google will fix Nest Doorbells throwing unwarranted ‘extreme temperature’ errors [U]](https://contextwindow.news/article/google-will-fix-nest-doorbells-throwing-unwarranted-extreme-temperature-errors-u)
+- [Fitbit Air gets December 2026 update with better stats & more workouts, including pickleball](https://contextwindow.news/article/fitbit-air-gets-december-2026-update-with-better-stats-and-more-workouts-including-pickleball)
 <!-- BLOG-POST-LIST:END -->
 
 ### Elsewhere
