@@ -27,11 +27,11 @@ Site: [briankerr.design](https://www.briankerr.design)
 ### Latest from The Context Window
 
 <!-- BLOG-POST-LIST:START -->
-- [Today’s Android app deals and freebies: STAR WARS KOTOR 1 and 2, MEGA MAN X, Ace Attorney, more](https://contextwindow.news/article/todays-android-app-deals-and-freebies-star-wars-kotor-1-and-2-mega-man-x-ace-attorney-more)
-- [A Kids’ Console With a Friendly Interface](https://contextwindow.news/article/a-kids-console-with-a-friendly-interface)
-- [Motorola Signature 27 review: The OnePlus 16 we’ll never get](https://contextwindow.news/article/motorola-signature-27-review-the-oneplus-16-well-never-get)
-- [Google will fix Nest Doorbells throwing unwarranted ‘extreme temperature’ errors [U]](https://contextwindow.news/article/google-will-fix-nest-doorbells-throwing-unwarranted-extreme-temperature-errors-u)
-- [Fitbit Air gets December 2026 update with better stats & more workouts, including pickleball](https://contextwindow.news/article/fitbit-air-gets-december-2026-update-with-better-stats-and-more-workouts-including-pickleball)
+- [The MCA Card You Always Wanted](https://contextwindow.news/article/the-mca-card-you-always-wanted)
+- [Rokid Color glasses channel the best Meta Ray-Ban Display and Even Realities G2 ideas](https://contextwindow.news/article/rokid-color-glasses-channel-the-best-meta-ray-ban-display-and-even-realities-g2-ideas)
+- [MagSafe accessories are too easy to detach, but this Quad Lock power bank seems to fix that](https://contextwindow.news/article/magsafe-accessories-are-too-easy-to-detach-but-this-quad-lock-power-bank-seems-to-fix-that)
+- [The Big Technology Guide To: AI ROI](https://contextwindow.news/article/the-big-technology-guide-to-ai-roi)
+- [The iPhone Duo may have fixed foldable cases, and I hope Android phones take note](https://contextwindow.news/article/the-iphone-duo-may-have-fixed-foldable-cases-and-i-hope-android-phones-take-note)
 <!-- BLOG-POST-LIST:END -->
 
 ### Elsewhere
