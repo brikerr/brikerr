@@ -27,11 +27,11 @@ Site: [briankerr.design](https://www.briankerr.design)
 ### Latest from The Context Window
 
 <!-- BLOG-POST-LIST:START -->
-- [The MCA Card You Always Wanted](https://contextwindow.news/article/the-mca-card-you-always-wanted)
-- [Rokid Color glasses channel the best Meta Ray-Ban Display and Even Realities G2 ideas](https://contextwindow.news/article/rokid-color-glasses-channel-the-best-meta-ray-ban-display-and-even-realities-g2-ideas)
-- [MagSafe accessories are too easy to detach, but this Quad Lock power bank seems to fix that](https://contextwindow.news/article/magsafe-accessories-are-too-easy-to-detach-but-this-quad-lock-power-bank-seems-to-fix-that)
-- [The Big Technology Guide To: AI ROI](https://contextwindow.news/article/the-big-technology-guide-to-ai-roi)
-- [The iPhone Duo may have fixed foldable cases, and I hope Android phones take note](https://contextwindow.news/article/the-iphone-duo-may-have-fixed-foldable-cases-and-i-hope-android-phones-take-note)
+- [Daily Token: AI Gets Its Hands Dirty: Bugs, Proofs, and Benchmarks](https://www.contextwindow.news/daily/2026-12-12)
+- [Daily Token: AI Finds Your Bugs Before Hackers Do](https://www.contextwindow.news/daily/2026-12-11)
+- [Daily Token: AI Grows Up: Power, Accountability, and Existential Dread](https://www.contextwindow.news/daily/2026-12-10)
+- [Daily Token: AI's Promise Runs Into Reality, Hardware, and Human Skeptics](https://www.contextwindow.news/daily/2026-12-09)
+- [Daily Token: AI Infrastructure Bets Get Bigger While Critics Sharpen Their Knives](https://www.contextwindow.news/daily/2026-12-08)
 <!-- BLOG-POST-LIST:END -->
 
 ### Elsewhere
