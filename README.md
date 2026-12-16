@@ -27,7 +27,7 @@ Site: [briankerr.design](https://www.briankerr.design)
 ### Latest from The Context Window
 
 <!-- BLOG-POST-LIST:START -->
-- [Daily Token: AI Widens Its Lead, On Every Front That Matters](https://www.contextwindow.news/daily/2026-12-16)
+- [Daily Token: AI Goes to Work: Enterprises Deploy, Gaps Widen](https://www.contextwindow.news/daily/2026-12-16)
 - [Daily Token: OpenAI Doubles Down While Open Models Face the Squeeze](https://www.contextwindow.news/daily/2026-12-15)
 - [Daily Token: AI Hype Meets Resistance From Designers, Builders, and Users](https://www.contextwindow.news/daily/2026-12-13)
 - [Daily Token: AI Gets Its Hands Dirty: Bugs, Proofs, and Benchmarks](https://www.contextwindow.news/daily/2026-12-12)
