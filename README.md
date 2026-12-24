@@ -27,11 +27,11 @@ Site: [briankerr.design](https://www.briankerr.design)
 ### Latest from The Context Window
 
 <!-- BLOG-POST-LIST:START -->
+- [Daily Token: OpenAI Buys Its Way Into Developer Infrastructure](https://www.contextwindow.news/daily/2026-12-24)
 - [Daily Token: OpenAI Doubles Down on Specialization While Google Breaks the Web](https://www.contextwindow.news/daily/2026-12-23)
 - [Daily Token: OpenAI Floods the Zone While Google Quietly Admits Its Dilemma](https://www.contextwindow.news/daily/2026-12-22)
 - [Daily Token: GPT-Ada Goes to Work: Science, Games, Agents](https://www.contextwindow.news/daily/2026-12-21)
 - [Daily Token: AI Gets More Capable, More Contested, More Complicated](https://www.contextwindow.news/daily/2026-12-20)
-- [Daily Token: AI Goes to Work: Enterprises Deploy, Gaps Widen](https://www.contextwindow.news/daily/2026-12-16)
 <!-- BLOG-POST-LIST:END -->
 
 ### Elsewhere
