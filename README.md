@@ -27,11 +27,11 @@ Site: [briankerr.design](https://www.briankerr.design)
 ### Latest from The Context Window
 
 <!-- BLOG-POST-LIST:START -->
+- [Daily Token: Agents Are Everywhere, and Nobody Fully Controls Them](https://www.contextwindow.news/daily/2026-12-26)
 - [Daily Token: Robots Cook, Molecules Discovered: AI Escapes the Screen](https://www.contextwindow.news/daily/2026-12-25)
 - [Daily Token: OpenAI Buys Its Way Into Developer Infrastructure](https://www.contextwindow.news/daily/2026-12-24)
 - [Daily Token: OpenAI Doubles Down on Specialization While Google Breaks the Web](https://www.contextwindow.news/daily/2026-12-23)
 - [Daily Token: OpenAI Floods the Zone While Google Quietly Admits Its Dilemma](https://www.contextwindow.news/daily/2026-12-22)
-- [Daily Token: GPT-Ada Goes to Work: Science, Games, Agents](https://www.contextwindow.news/daily/2026-12-21)
 <!-- BLOG-POST-LIST:END -->
 
 ### Elsewhere
