@@ -27,11 +27,11 @@ Site: [briankerr.design](https://www.briankerr.design)
 ### Latest from The Context Window
 
 <!-- BLOG-POST-LIST:START -->
+- [Daily Token: AI Gets Personal, Hardware Gets Ambitious, Trust Gets Complicated](https://www.contextwindow.news/daily/2026-12-29)
 - [Daily Token: AI Misbehaves, Locks You Out, and Rewrites Everything](https://www.contextwindow.news/daily/2026-12-28)
 - [Daily Token: AI Cracks Under Pressure, Hardware Hums With Ambition](https://www.contextwindow.news/daily/2026-12-27)
 - [Daily Token: Agents Are Everywhere, and Nobody Fully Controls Them](https://www.contextwindow.news/daily/2026-12-26)
 - [Daily Token: Robots Cook, Molecules Discovered: AI Escapes the Screen](https://www.contextwindow.news/daily/2026-12-25)
-- [Daily Token: OpenAI Buys Its Way Into Developer Infrastructure](https://www.contextwindow.news/daily/2026-12-24)
 <!-- BLOG-POST-LIST:END -->
 
 ### Elsewhere
