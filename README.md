@@ -27,11 +27,11 @@ Site: [briankerr.design](https://www.briankerr.design)
 ### Latest from The Context Window
 
 <!-- BLOG-POST-LIST:START -->
+- [Daily Token: AI Gets Cheaper, Riskier, and Harder to Govern All at Once](https://www.contextwindow.news/daily/2026-12-31)
 - [Daily Token: The AI Economy Fragments Into Winners, Losers, and Blockers](https://www.contextwindow.news/daily/2026-12-30)
 - [Daily Token: AI Gets Personal, Hardware Gets Ambitious, Trust Gets Complicated](https://www.contextwindow.news/daily/2026-12-29)
 - [Daily Token: AI Misbehaves, Locks You Out, and Rewrites Everything](https://www.contextwindow.news/daily/2026-12-28)
 - [Daily Token: AI Cracks Under Pressure, Hardware Hums With Ambition](https://www.contextwindow.news/daily/2026-12-27)
-- [Daily Token: Agents Are Everywhere, and Nobody Fully Controls Them](https://www.contextwindow.news/daily/2026-12-26)
 <!-- BLOG-POST-LIST:END -->
 
 ### Elsewhere
